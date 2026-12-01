@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Skylar Eade’s website, home to Party Sports Arena and its privacy policy.">
+  <meta name="theme-color" content="#f4f1ea">
+  <title>Skylar Eade</title>
+  <style>
+    :root { color-scheme: light; background: #f4f1ea; color: #26342c; font: 1rem/1.6 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; display: grid; grid-template-rows: auto 1fr auto; }
+    .wrap { width: min(100% - 2.5rem, 56rem); margin-inline: auto; }
+    header, footer { padding-block: 1.15rem; }
+    header .wrap { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .4rem 1.5rem; }
+    .name { font-weight: 700; }
+    a { color: #365943; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #365943; outline-offset: .25rem; }
+    main { padding-block: clamp(3rem, 13vh, 8rem); }
+    h1, h2 { margin: 0; font-family: Georgia, serif; font-weight: 400; line-height: 1.03; }
+    h1 { font-size: clamp(3.4rem, 10vw, 7rem); letter-spacing: -.05em; }
+    h2 { font-size: clamp(1.75rem, 4.5vw, 2.6rem); }
+    .project { max-width: 38rem; margin-top: clamp(2rem, 7vh, 4.5rem); padding-top: 1.4rem; border-top: 1px solid #b7c1b6; }
+    .project p { max-width: 43ch; margin: .65rem 0 0; }
+    footer { border-top: 1px solid #cdd2c8; color: #425548; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="name">skylareade.com</span>
+      <nav aria-label="Site"><a href="./privacy/">Privacy policy</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Skylar Eade</h1>
+    <section class="project" aria-labelledby="arena-title">
+      <h2 id="arena-title">Party Sports Arena</h2>
+      <p>A landscape Android game with offline 3v3 matches. Jump, slide, and aim across three arena modes.</p>
+    </section>
+  </main>
+  <footer><div class="wrap">Skylar Eade</div></footer>
+</body>
+</html>
